@@ -181,6 +181,7 @@ The full stack for running AI on your own hardware: models, inference, embedding
 - [Ray Serve](https://github.com/ray-project/ray) - Scalable model serving library within Ray.
 - [Seldon Core](https://github.com/SeldonIO/seldon-core) - ML deployment on Kubernetes with explainers and monitors.
 - [SkyPilot](https://github.com/skypilot-org/skypilot) - Run AI workloads on any cloud or cluster.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents that records every conversation, tool call, log and cost, and runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm.
 
 ## Learning
 
