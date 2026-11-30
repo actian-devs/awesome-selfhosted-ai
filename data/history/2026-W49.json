@@ -1,0 +1,2809 @@
+{
+  "week": "2026-W49",
+  "taken_at": "2026-11-30T17:31:51+00:00",
+  "entries": {
+    "actian-agent-memory-hub": {
+      "name": "Actian Agent Memory Hub",
+      "url": "https://github.com/actian-devs/agent-memory-hub",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/actian-devs/agent-memory-hub",
+        "stars": 42,
+        "forks": 6,
+        "open_issues": 1,
+        "pushed_at": "2026-10-09T17:23:49Z",
+        "archived": false,
+        "license": null,
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 2
+      }
+    },
+    "actian-vectorai-db": {
+      "name": "Actian VectorAI DB",
+      "url": "https://www.actian.com/databases/vectorai-db/",
+      "category": "vector-databases"
+    },
+    "agents-course": {
+      "name": "Agents Course",
+      "url": "https://github.com/huggingface/agents-course",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/agents-course",
+        "stars": 35603,
+        "forks": 2554,
+        "open_issues": 199,
+        "pushed_at": "2026-11-27T09:10:12Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 197
+      }
+    },
+    "agno": {
+      "name": "Agno",
+      "url": "https://github.com/agno-agi/agno",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/agno-agi/agno",
+        "stars": 43342,
+        "forks": 6364,
+        "open_issues": 1985,
+        "pushed_at": "2026-11-30T17:04:31Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v3.2.1",
+        "latest_release_at": "2026-11-17T17:05:45Z",
+        "contributors": 651
+      }
+    },
+    "ai-agent-memory-architecture": {
+      "name": "AI Agent Memory Architecture",
+      "url": "https://dev.to/actiandev/what-you-need-to-know-about-ai-agent-memory-architecture-49ek",
+      "category": "learning"
+    },
+    "aider": {
+      "name": "Aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/Aider-AI/aider",
+        "stars": 50321,
+        "forks": 5203,
+        "open_issues": 2003,
+        "pushed_at": "2026-05-22T14:02:20Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.86.0",
+        "latest_release_at": "2025-08-09T17:42:19Z",
+        "contributors": 182
+      }
+    },
+    "ann-benchmarks": {
+      "name": "ANN-Benchmarks",
+      "url": "https://github.com/erikbern/ann-benchmarks",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/erikbern/ann-benchmarks",
+        "stars": 5753,
+        "forks": 911,
+        "open_issues": 131,
+        "pushed_at": "2026-07-10T08:44:55Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 113
+      }
+    },
+    "anythingllm": {
+      "name": "AnythingLLM",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/Mintplex-Labs/anything-llm",
+        "stars": 68787,
+        "forks": 7791,
+        "open_issues": 374,
+        "pushed_at": "2026-11-24T21:12:02Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.20.0",
+        "latest_release_at": "2026-11-17T20:38:19Z",
+        "contributors": 301
+      }
+    },
+    "autoawq": {
+      "name": "AutoAWQ",
+      "url": "https://github.com/casper-hansen/AutoAWQ",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/casper-hansen/AutoAWQ",
+        "stars": 2343,
+        "forks": 310,
+        "open_issues": 202,
+        "pushed_at": "2025-05-11T08:52:59Z",
+        "archived": true,
+        "license": "MIT",
+        "latest_release": "v0.2.9",
+        "latest_release_at": "2025-05-11T08:53:09Z",
+        "contributors": 57
+      }
+    },
+    "autogen": {
+      "name": "AutoGen",
+      "url": "https://github.com/microsoft/autogen",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/microsoft/autogen",
+        "stars": 61963,
+        "forks": 9431,
+        "open_issues": 1178,
+        "pushed_at": "2026-11-12T10:19:36Z",
+        "archived": true,
+        "license": "CC-BY-4.0",
+        "latest_release": "python-v0.7.5",
+        "latest_release_at": "2025-09-30T06:18:26Z",
+        "contributors": 536
+      }
+    },
+    "autogptq": {
+      "name": "AutoGPTQ",
+      "url": "https://github.com/AutoGPTQ/AutoGPTQ",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/AutoGPTQ/AutoGPTQ",
+        "stars": 5066,
+        "forks": 547,
+        "open_issues": 272,
+        "pushed_at": "2025-04-11T13:27:20Z",
+        "archived": true,
+        "license": "MIT",
+        "latest_release": "v0.7.1",
+        "latest_release_at": "2024-03-01T13:14:57Z",
+        "contributors": 50
+      }
+    },
+    "beir": {
+      "name": "BEIR",
+      "url": "https://github.com/beir-cellar/beir",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/beir-cellar/beir",
+        "stars": 2339,
+        "forks": 257,
+        "open_issues": 88,
+        "pushed_at": "2025-10-16T06:38:03Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v2.2.0",
+        "latest_release_at": "2025-06-04T18:42:18Z",
+        "contributors": 18
+      }
+    },
+    "bentoml": {
+      "name": "BentoML",
+      "url": "https://github.com/bentoml/BentoML",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/bentoml/BentoML",
+        "stars": 8954,
+        "forks": 1071,
+        "open_issues": 309,
+        "pushed_at": "2026-11-17T01:44:00Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.4.40",
+        "latest_release_at": "2026-10-23T19:51:33Z",
+        "contributors": 240
+      }
+    },
+    "big-agi": {
+      "name": "Big-AGI",
+      "url": "https://github.com/enricoros/big-AGI",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/enricoros/big-AGI",
+        "stars": 7166,
+        "forks": 1599,
+        "open_issues": 192,
+        "pushed_at": "2026-11-27T07:58:21Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v2.1.3",
+        "latest_release_at": "2026-10-27T07:06:36Z",
+        "contributors": 69
+      }
+    },
+    "bitsandbytes": {
+      "name": "bitsandbytes",
+      "url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+        "stars": 8560,
+        "forks": 959,
+        "open_issues": 130,
+        "pushed_at": "2026-11-27T20:30:20Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "0.50.2",
+        "latest_release_at": "2026-08-27T00:13:56Z",
+        "contributors": 148
+      }
+    },
+    "browser-use": {
+      "name": "Browser Use",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/browser-use/browser-use",
+        "stars": 122404,
+        "forks": 13700,
+        "open_issues": 599,
+        "pushed_at": "2026-11-30T11:26:08Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "1.0.10",
+        "latest_release_at": "2026-11-30T07:21:54Z",
+        "contributors": 386
+      }
+    },
+    "camel": {
+      "name": "CAMEL",
+      "url": "https://github.com/camel-ai/camel",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/camel-ai/camel",
+        "stars": 18084,
+        "forks": 2162,
+        "open_issues": 695,
+        "pushed_at": "2026-11-23T09:40:39Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.2.90",
+        "latest_release_at": "2026-03-22T08:37:36Z",
+        "contributors": 238
+      }
+    },
+    "candle": {
+      "name": "candle",
+      "url": "https://github.com/huggingface/candle",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/candle",
+        "stars": 21457,
+        "forks": 1899,
+        "open_issues": 1036,
+        "pushed_at": "2026-11-27T23:36:28Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 296
+      }
+    },
+    "chroma": {
+      "name": "Chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/chroma-core/chroma",
+        "stars": 29807,
+        "forks": 2634,
+        "open_issues": 1005,
+        "pushed_at": "2026-11-28T02:53:25Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "1.5.9",
+        "latest_release_at": "2026-05-05T05:55:40Z",
+        "contributors": 197
+      }
+    },
+    "cloaked-ai-ironcore-alloy": {
+      "name": "Cloaked AI (IronCore Alloy)",
+      "url": "https://github.com/IronCoreLabs/ironcore-alloy",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/IronCoreLabs/ironcore-alloy",
+        "stars": 32,
+        "forks": 6,
+        "open_issues": 16,
+        "pushed_at": "2026-11-13T21:42:36Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "0.16.2",
+        "latest_release_at": "2026-10-27T19:21:29Z",
+        "contributors": 11
+      }
+    },
+    "cognee": {
+      "name": "cognee",
+      "url": "https://github.com/topoteretes/cognee",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/topoteretes/cognee",
+        "stars": 33743,
+        "forks": 3577,
+        "open_issues": 1173,
+        "pushed_at": "2026-11-30T17:31:12Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.6.11",
+        "latest_release_at": "2026-11-26T17:05:51Z",
+        "contributors": 339
+      }
+    },
+    "comfyui": {
+      "name": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/Comfy-Org/ComfyUI",
+        "stars": 149349,
+        "forks": 17836,
+        "open_issues": 5685,
+        "pushed_at": "2026-11-30T17:31:38Z",
+        "archived": false,
+        "license": "GPL-3.0",
+        "latest_release": "v0.46.0",
+        "latest_release_at": "2026-11-18T22:55:32Z",
+        "contributors": 366
+      }
+    },
+    "comparing-embedded-vector-databases": {
+      "name": "Comparing Embedded Vector Databases",
+      "url": "https://www.actian.com/blog/developer/comparing-embedded-vector-databases/",
+      "category": "learning"
+    },
+    "continue": {
+      "name": "Continue",
+      "url": "https://github.com/continuedev/continue",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/continuedev/continue",
+        "stars": 36592,
+        "forks": 5600,
+        "open_issues": 858,
+        "pushed_at": "2026-11-29T23:45:12Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v2.0.0-vscode",
+        "latest_release_at": "2026-06-19T00:24:01Z",
+        "contributors": 507
+      }
+    },
+    "crewai": {
+      "name": "CrewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/crewAIInc/crewAI",
+        "stars": 61386,
+        "forks": 9337,
+        "open_issues": 1373,
+        "pushed_at": "2026-11-30T14:37:10Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "1.15.47",
+        "latest_release_at": "2026-11-30T13:42:56Z",
+        "contributors": 397
+      }
+    },
+    "ctranslate2": {
+      "name": "CTranslate2",
+      "url": "https://github.com/OpenNMT/CTranslate2",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/OpenNMT/CTranslate2",
+        "stars": 4774,
+        "forks": 565,
+        "open_issues": 277,
+        "pushed_at": "2026-11-28T07:34:25Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v4.9.1",
+        "latest_release_at": "2026-11-22T10:06:53Z",
+        "contributors": 86
+      }
+    },
+    "datasets": {
+      "name": "Datasets",
+      "url": "https://github.com/huggingface/datasets",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/datasets",
+        "stars": 22201,
+        "forks": 3714,
+        "open_issues": 1824,
+        "pushed_at": "2026-11-30T15:05:41Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "5.2.0",
+        "latest_release_at": "2026-11-09T21:40:43Z",
+        "contributors": 749
+      }
+    },
+    "deepeval": {
+      "name": "DeepEval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/confident-ai/deepeval",
+        "stars": 19739,
+        "forks": 2291,
+        "open_issues": 954,
+        "pushed_at": "2026-11-30T06:21:35Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "python-v4.2.4",
+        "latest_release_at": "2026-09-22T16:36:00Z",
+        "contributors": 351
+      }
+    },
+    "deepseek-r1": {
+      "name": "DeepSeek-R1",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/deepseek-ai/DeepSeek-R1",
+        "stars": 92055,
+        "forks": 11657,
+        "open_issues": 45,
+        "pushed_at": "2025-06-27T08:35:54Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.0.0",
+        "latest_release_at": "2025-06-27T08:39:13Z",
+        "contributors": 12
+      }
+    },
+    "dify": {
+      "name": "Dify",
+      "url": "https://github.com/langgenius/dify",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/langgenius/dify",
+        "stars": 162166,
+        "forks": 25610,
+        "open_issues": 1344,
+        "pushed_at": "2026-11-30T15:36:15Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "1.20.0",
+        "latest_release_at": "2026-11-18T09:55:28Z",
+        "contributors": 1649
+      }
+    },
+    "docling": {
+      "name": "Docling",
+      "url": "https://github.com/docling-project/docling",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/docling-project/docling",
+        "stars": 71229,
+        "forks": 5487,
+        "open_issues": 1138,
+        "pushed_at": "2026-11-30T12:51:54Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v2.155.0",
+        "latest_release_at": "2026-11-30T11:58:16Z",
+        "contributors": 465
+      }
+    },
+    "dolma": {
+      "name": "Dolma",
+      "url": "https://github.com/allenai/dolma",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/allenai/dolma",
+        "stars": 1568,
+        "forks": 209,
+        "open_issues": 32,
+        "pushed_at": "2026-08-24T23:21:57Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.2.1",
+        "latest_release_at": "2025-07-07T15:47:20Z",
+        "contributors": 29
+      }
+    },
+    "dspy": {
+      "name": "DSPy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/stanfordnlp/dspy",
+        "stars": 39320,
+        "forks": 3569,
+        "open_issues": 870,
+        "pushed_at": "2026-11-29T14:15:03Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "3.5.0",
+        "latest_release_at": "2026-11-10T16:25:47Z",
+        "contributors": 484
+      }
+    },
+    "elasticsearch": {
+      "name": "Elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/elastic/elasticsearch",
+        "stars": 78859,
+        "forks": 26131,
+        "open_issues": 6713,
+        "pushed_at": "2026-11-30T17:31:41Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v9.5.7",
+        "latest_release_at": "2026-11-23T13:21:48Z",
+        "contributors": 2587
+      }
+    },
+    "eleutherai-the-pile": {
+      "name": "EleutherAI The Pile",
+      "url": "https://github.com/EleutherAI/the-pile",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/EleutherAI/the-pile",
+        "stars": 1678,
+        "forks": 149,
+        "open_issues": 28,
+        "pushed_at": "2023-04-27T21:00:48Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 7
+      }
+    },
+    "exllamav2": {
+      "name": "ExLlamaV2",
+      "url": "https://github.com/turboderp-org/exllamav2",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/turboderp-org/exllamav2",
+        "stars": 4659,
+        "forks": 353,
+        "open_issues": 163,
+        "pushed_at": "2026-03-04T13:12:20Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.3.2",
+        "latest_release_at": "2025-07-13T22:14:34Z",
+        "contributors": 57
+      }
+    },
+    "exo": {
+      "name": "exo",
+      "url": "https://github.com/exo-explore/exo",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/exo-explore/exo",
+        "stars": 48654,
+        "forks": 3635,
+        "open_issues": 473,
+        "pushed_at": "2026-11-06T22:00:57Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.0.71",
+        "latest_release_at": "2026-04-23T15:04:10Z",
+        "contributors": 107
+      }
+    },
+    "faiss": {
+      "name": "Faiss",
+      "url": "https://github.com/facebookresearch/faiss",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/facebookresearch/faiss",
+        "stars": 41983,
+        "forks": 4683,
+        "open_issues": 414,
+        "pushed_at": "2026-11-30T12:12:51Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.16.0",
+        "latest_release_at": "2026-11-10T16:03:21Z",
+        "contributors": 383
+      }
+    },
+    "fastembed": {
+      "name": "FastEmbed",
+      "url": "https://github.com/qdrant/fastembed",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/qdrant/fastembed",
+        "stars": 3315,
+        "forks": 320,
+        "open_issues": 123,
+        "pushed_at": "2026-11-30T17:18:18Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.9.1",
+        "latest_release_at": "2026-10-24T18:32:20Z",
+        "contributors": 72
+      }
+    },
+    "fineweb": {
+      "name": "FineWeb",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "category": "datasets-benchmarks"
+    },
+    "flagembedding": {
+      "name": "FlagEmbedding",
+      "url": "https://github.com/FlagOpen/FlagEmbedding",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/FlagOpen/FlagEmbedding",
+        "stars": 12374,
+        "forks": 955,
+        "open_issues": 946,
+        "pushed_at": "2026-10-27T09:50:16Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.4.2",
+        "latest_release_at": "2026-08-24T02:55:16Z",
+        "contributors": 72
+      }
+    },
+    "flowise": {
+      "name": "Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/FlowiseAI/Flowise",
+        "stars": 55604,
+        "forks": 25101,
+        "open_issues": 1031,
+        "pushed_at": "2026-08-13T12:38:19Z",
+        "archived": true,
+        "license": "NOASSERTION",
+        "latest_release": "flowise@3.1.4",
+        "latest_release_at": "2026-07-29T15:51:25Z",
+        "contributors": 331
+      }
+    },
+    "gemma": {
+      "name": "Gemma",
+      "url": "https://github.com/google-deepmind/gemma",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/google-deepmind/gemma",
+        "stars": 5886,
+        "forks": 1058,
+        "open_issues": 348,
+        "pushed_at": "2026-11-25T17:26:24Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v4.0.1",
+        "latest_release_at": "2026-05-20T15:37:55Z",
+        "contributors": 44
+      }
+    },
+    "genai-agents": {
+      "name": "GenAI Agents",
+      "url": "https://github.com/NirDiamant/GenAI_Agents",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/NirDiamant/GenAI_Agents",
+        "stars": 25164,
+        "forks": 4208,
+        "open_issues": 21,
+        "pushed_at": "2026-11-24T09:20:28Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "book-v1.0",
+        "latest_release_at": "2026-10-26T13:00:21Z",
+        "contributors": 54
+      }
+    },
+    "generative-ai-for-beginners": {
+      "name": "Generative AI for Beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/microsoft/generative-ai-for-beginners",
+        "stars": 124600,
+        "forks": 67288,
+        "open_issues": 8,
+        "pushed_at": "2026-11-26T03:43:40Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 168
+      }
+    },
+    "ggml": {
+      "name": "ggml",
+      "url": "https://github.com/ggml-org/ggml",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/ggml-org/ggml",
+        "stars": 16261,
+        "forks": 2081,
+        "open_issues": 391,
+        "pushed_at": "2026-11-26T07:26:39Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.1.1",
+        "latest_release_at": "2026-11-26T07:26:40Z",
+        "contributors": 949
+      }
+    },
+    "giskard": {
+      "name": "Giskard",
+      "url": "https://github.com/Giskard-AI/giskard-oss",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/Giskard-AI/giskard-oss",
+        "stars": 5976,
+        "forks": 587,
+        "open_issues": 102,
+        "pushed_at": "2026-11-30T06:51:15Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "giskard-scan/v1.0.2",
+        "latest_release_at": "2026-11-16T05:50:08Z",
+        "contributors": 98
+      }
+    },
+    "glm-4": {
+      "name": "GLM-4",
+      "url": "https://github.com/zai-org/GLM-4",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/zai-org/GLM-4",
+        "stars": 7079,
+        "forks": 624,
+        "open_issues": 47,
+        "pushed_at": "2026-08-05T07:08:46Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 30
+      }
+    },
+    "gpt-oss": {
+      "name": "gpt-oss",
+      "url": "https://github.com/openai/gpt-oss",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/openai/gpt-oss",
+        "stars": 20574,
+        "forks": 2202,
+        "open_issues": 175,
+        "pushed_at": "2026-10-29T16:42:13Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.0.9",
+        "latest_release_at": "2026-01-13T19:03:30Z",
+        "contributors": 65
+      }
+    },
+    "gpt4all": {
+      "name": "GPT4All",
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/nomic-ai/gpt4all",
+        "stars": 77335,
+        "forks": 8259,
+        "open_issues": 772,
+        "pushed_at": "2025-05-27T20:05:19Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v3.10.0",
+        "latest_release_at": "2025-02-25T00:41:39Z",
+        "contributors": 122
+      }
+    },
+    "gpustack": {
+      "name": "GPUStack",
+      "url": "https://github.com/gpustack/gpustack",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/gpustack/gpustack",
+        "stars": 6144,
+        "forks": 769,
+        "open_issues": 844,
+        "pushed_at": "2026-11-30T03:25:40Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v2.3.1",
+        "latest_release_at": "2026-11-11T16:23:37Z",
+        "contributors": 85
+      }
+    },
+    "graphiti": {
+      "name": "Graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/getzep/graphiti",
+        "stars": 33200,
+        "forks": 3428,
+        "open_issues": 588,
+        "pushed_at": "2026-11-30T16:10:02Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "mcp-v1.1.5",
+        "latest_release_at": "2026-11-24T17:09:14Z",
+        "contributors": 66
+      }
+    },
+    "graphrag": {
+      "name": "GraphRAG",
+      "url": "https://github.com/microsoft/graphrag",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/microsoft/graphrag",
+        "stars": 36786,
+        "forks": 3900,
+        "open_issues": 71,
+        "pushed_at": "2026-11-30T07:47:25Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v3.3.0",
+        "latest_release_at": "2026-10-08T18:28:43Z",
+        "contributors": 51
+      }
+    },
+    "haystack": {
+      "name": "Haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/deepset-ai/haystack",
+        "stars": 27136,
+        "forks": 3535,
+        "open_issues": 179,
+        "pushed_at": "2026-11-30T14:45:01Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v3.5.0",
+        "latest_release_at": "2026-11-10T12:34:55Z",
+        "contributors": 600
+      }
+    },
+    "helicone": {
+      "name": "Helicone",
+      "url": "https://github.com/Helicone/helicone",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/Helicone/helicone",
+        "stars": 6296,
+        "forks": 712,
+        "open_issues": 198,
+        "pushed_at": "2026-11-26T03:35:40Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v2025.08.21-1",
+        "latest_release_at": "2025-08-21T18:47:38Z",
+        "contributors": 103
+      }
+    },
+    "how-to-evaluate-vector-databases": {
+      "name": "How to Evaluate Vector Databases",
+      "url": "https://www.actian.com/blog/databases/how-to-evaluate-vector-databases-in-2026/",
+      "category": "learning"
+    },
+    "how-to-measure-rag-system-performance": {
+      "name": "How to Measure RAG System Performance",
+      "url": "https://dev.to/actiandev/how-to-measure-rag-system-performance-1i1h",
+      "category": "learning"
+    },
+    "hugging-face-course": {
+      "name": "Hugging Face course",
+      "url": "https://github.com/huggingface/course",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/course",
+        "stars": 4400,
+        "forks": 1492,
+        "open_issues": 573,
+        "pushed_at": "2026-11-17T17:24:43Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 229
+      }
+    },
+    "hugging-face-discord": {
+      "name": "Hugging Face Discord",
+      "url": "https://discord.com/invite/hugging-face-879548962464493619",
+      "category": "communities"
+    },
+    "hugging-face-forums": {
+      "name": "Hugging Face Forums",
+      "url": "https://discuss.huggingface.co/",
+      "category": "communities"
+    },
+    "hugging-face-tgi": {
+      "name": "Hugging Face TGI",
+      "url": "https://github.com/huggingface/text-generation-inference",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/text-generation-inference",
+        "stars": 10874,
+        "forks": 1293,
+        "open_issues": 324,
+        "pushed_at": "2026-03-21T11:34:22Z",
+        "archived": true,
+        "license": "Apache-2.0",
+        "latest_release": "v3.3.7",
+        "latest_release_at": "2025-12-19T14:35:25Z",
+        "contributors": 148
+      }
+    },
+    "infinity": {
+      "name": "Infinity",
+      "url": "https://github.com/michaelfeil/infinity",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/michaelfeil/infinity",
+        "stars": 2994,
+        "forks": 223,
+        "open_issues": 164,
+        "pushed_at": "2026-11-12T20:51:26Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v3.0.0",
+        "latest_release_at": "2026-10-26T03:02:21Z",
+        "contributors": 39
+      }
+    },
+    "jan": {
+      "name": "Jan",
+      "url": "https://github.com/janhq/jan",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/janhq/jan",
+        "stars": 46301,
+        "forks": 3297,
+        "open_issues": 583,
+        "pushed_at": "2026-11-23T07:01:13Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v0.8.8",
+        "latest_release_at": "2026-10-28T03:31:54Z",
+        "contributors": 193
+      }
+    },
+    "jina-embeddings": {
+      "name": "Jina Embeddings",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v3",
+      "category": "embeddings"
+    },
+    "khoj": {
+      "name": "Khoj",
+      "url": "https://github.com/khoj-ai/khoj",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/khoj-ai/khoj",
+        "stars": 38296,
+        "forks": 2571,
+        "open_issues": 181,
+        "pushed_at": "2026-08-02T01:55:40Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "2.0.0-beta.28",
+        "latest_release_at": "2026-03-26T03:36:04Z",
+        "contributors": 76
+      }
+    },
+    "koboldcpp": {
+      "name": "KoboldCpp",
+      "url": "https://github.com/LostRuins/koboldcpp",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/LostRuins/koboldcpp",
+        "stars": 12433,
+        "forks": 832,
+        "open_issues": 553,
+        "pushed_at": "2026-11-30T11:19:46Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "v1.125.1",
+        "latest_release_at": "2026-11-22T07:54:20Z",
+        "contributors": 2365
+      }
+    },
+    "kserve": {
+      "name": "KServe",
+      "url": "https://github.com/kserve/kserve",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/kserve/kserve",
+        "stars": 6280,
+        "forks": 1821,
+        "open_issues": 335,
+        "pushed_at": "2026-11-30T17:15:10Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.21.0",
+        "latest_release_at": "2026-09-25T17:04:20Z",
+        "contributors": 407
+      }
+    },
+    "ktransformers": {
+      "name": "KTransformers",
+      "url": "https://github.com/kvcache-ai/ktransformers",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/kvcache-ai/ktransformers",
+        "stars": 19712,
+        "forks": 1607,
+        "open_issues": 548,
+        "pushed_at": "2026-11-26T14:09:40Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.7.2",
+        "latest_release_at": "2026-10-15T07:09:13Z",
+        "contributors": 136
+      }
+    },
+    "kuberay": {
+      "name": "KubeRay",
+      "url": "https://github.com/kuberay-project/kuberay",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/kuberay-project/kuberay",
+        "stars": 2776,
+        "forks": 925,
+        "open_issues": 766,
+        "pushed_at": "2026-11-26T01:30:36Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.8.0",
+        "latest_release_at": "2026-11-26T01:22:14Z",
+        "contributors": 294
+      }
+    },
+    "lancedb": {
+      "name": "LanceDB",
+      "url": "https://github.com/lancedb/lancedb",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/lancedb/lancedb",
+        "stars": 12006,
+        "forks": 1201,
+        "open_issues": 604,
+        "pushed_at": "2026-11-30T17:13:33Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.42.0",
+        "latest_release_at": "2026-11-30T10:57:30Z",
+        "contributors": 344
+      }
+    },
+    "langchain": {
+      "name": "LangChain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/langchain-ai/langchain",
+        "stars": 150190,
+        "forks": 25215,
+        "open_issues": 795,
+        "pushed_at": "2026-11-30T08:21:22Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "langchain-core==1.8.5",
+        "latest_release_at": "2026-11-25T21:52:39Z",
+        "contributors": 3754
+      }
+    },
+    "langfuse": {
+      "name": "Langfuse",
+      "url": "https://github.com/langfuse/langfuse",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/langfuse/langfuse",
+        "stars": 38017,
+        "forks": 4350,
+        "open_issues": 1245,
+        "pushed_at": "2026-11-30T17:31:01Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v4.89.0",
+        "latest_release_at": "2026-11-30T14:31:21Z",
+        "contributors": 240
+      }
+    },
+    "langgraph": {
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/langchain-ai/langgraph",
+        "stars": 45621,
+        "forks": 7902,
+        "open_issues": 513,
+        "pushed_at": "2026-11-30T17:25:38Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "cli==0.4.44",
+        "latest_release_at": "2026-11-25T20:52:34Z",
+        "contributors": 295
+      }
+    },
+    "latent-space": {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/",
+      "category": "communities"
+    },
+    "letta": {
+      "name": "Letta",
+      "url": "https://github.com/letta-ai/letta",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/letta-ai/letta",
+        "stars": 25598,
+        "forks": 2698,
+        "open_issues": 1,
+        "pushed_at": "2026-10-18T22:28:04Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "0.16.8",
+        "latest_release_at": "2026-05-14T17:14:24Z",
+        "contributors": 155
+      }
+    },
+    "librechat": {
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/LibreChat-AI/LibreChat",
+        "stars": 47691,
+        "forks": 9840,
+        "open_issues": 1110,
+        "pushed_at": "2026-11-30T17:30:39Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 426
+      }
+    },
+    "lightrag": {
+      "name": "LightRAG",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/HKUDS/LightRAG",
+        "stars": 40958,
+        "forks": 5841,
+        "open_issues": 231,
+        "pushed_at": "2026-11-30T13:22:33Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.5.8",
+        "latest_release_at": "2026-11-23T22:42:30Z",
+        "contributors": 437
+      }
+    },
+    "litellm": {
+      "name": "LiteLLM",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/BerriAI/litellm",
+        "stars": 64181,
+        "forks": 13690,
+        "open_issues": 5627,
+        "pushed_at": "2026-11-30T17:31:54Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v1.111.1",
+        "latest_release_at": "2026-11-29T00:04:20Z",
+        "contributors": 1989
+      }
+    },
+    "llama-cpp": {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/ggml-org/llama.cpp",
+        "stars": 136753,
+        "forks": 26308,
+        "open_issues": 2734,
+        "pushed_at": "2026-11-30T17:13:43Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.1.0",
+        "latest_release_at": "2026-11-26T09:16:47Z",
+        "contributors": 2333
+      }
+    },
+    "llama-cpp-python": {
+      "name": "llama-cpp-python",
+      "url": "https://github.com/abetlen/llama-cpp-python",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/abetlen/llama-cpp-python",
+        "stars": 10703,
+        "forks": 1494,
+        "open_issues": 747,
+        "pushed_at": "2026-11-23T12:28:30Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.3.38-hip-radeon",
+        "latest_release_at": "2026-11-23T12:28:31Z",
+        "contributors": 201
+      }
+    },
+    "llama-models": {
+      "name": "Llama models",
+      "url": "https://github.com/meta-llama/llama-models",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/meta-llama/llama-models",
+        "stars": 7730,
+        "forks": 1408,
+        "open_issues": 238,
+        "pushed_at": "2026-02-11T16:38:31Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v0.2.0",
+        "latest_release_at": "2025-04-05T19:02:56Z",
+        "contributors": 44
+      }
+    },
+    "llamafile": {
+      "name": "llamafile",
+      "url": "https://github.com/mozilla-ai/llamafile",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/mozilla-ai/llamafile",
+        "stars": 26755,
+        "forks": 1680,
+        "open_issues": 208,
+        "pushed_at": "2026-11-09T00:15:20Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "0.10.6",
+        "latest_release_at": "2026-09-15T16:02:33Z",
+        "contributors": 80
+      }
+    },
+    "llamaindex": {
+      "name": "LlamaIndex",
+      "url": "https://github.com/run-llama/llama_index",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/run-llama/llama_index",
+        "stars": 53084,
+        "forks": 8681,
+        "open_issues": 1639,
+        "pushed_at": "2026-11-26T17:46:19Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.14.26",
+        "latest_release_at": "2026-11-13T22:38:15Z",
+        "contributors": 2012
+      }
+    },
+    "llm-c": {
+      "name": "llm.c",
+      "url": "https://github.com/karpathy/llm.c",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/karpathy/llm.c",
+        "stars": 31591,
+        "forks": 3844,
+        "open_issues": 236,
+        "pushed_at": "2025-06-26T17:03:40Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 70
+      }
+    },
+    "llm-course": {
+      "name": "LLM Course",
+      "url": "https://github.com/mlabonne/llm-course",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/mlabonne/llm-course",
+        "stars": 85351,
+        "forks": 9915,
+        "open_issues": 92,
+        "pushed_at": "2026-02-05T13:09:26Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 3
+      }
+    },
+    "llm-d": {
+      "name": "llm-d",
+      "url": "https://github.com/llm-d/llm-d",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/llm-d/llm-d",
+        "stars": 5391,
+        "forks": 969,
+        "open_issues": 191,
+        "pushed_at": "2026-11-30T15:39:19Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.0.0",
+        "latest_release_at": "2026-10-20T02:30:10Z",
+        "contributors": 275
+      }
+    },
+    "llm-datasets": {
+      "name": "LLM Datasets",
+      "url": "https://github.com/mlabonne/llm-datasets",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/mlabonne/llm-datasets",
+        "stars": 4843,
+        "forks": 410,
+        "open_issues": 11,
+        "pushed_at": "2026-04-29T18:17:40Z",
+        "archived": false,
+        "license": null,
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 7
+      }
+    },
+    "llm-guard": {
+      "name": "LLM Guard",
+      "url": "https://github.com/protectai/llm-guard",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/protectai/llm-guard",
+        "stars": 3225,
+        "forks": 479,
+        "open_issues": 37,
+        "pushed_at": "2026-07-08T23:58:40Z",
+        "archived": true,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 24
+      }
+    },
+    "llms-from-scratch": {
+      "name": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/rasbt/LLMs-from-scratch",
+        "stars": 109342,
+        "forks": 16894,
+        "open_issues": 9,
+        "pushed_at": "2026-11-26T15:25:17Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 79
+      }
+    },
+    "lm-evaluation-harness": {
+      "name": "LM Evaluation Harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/EleutherAI/lm-evaluation-harness",
+        "stars": 14559,
+        "forks": 3857,
+        "open_issues": 1434,
+        "pushed_at": "2026-11-04T14:34:40Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.4.13",
+        "latest_release_at": "2026-08-31T20:42:30Z",
+        "contributors": 460
+      }
+    },
+    "lmdeploy": {
+      "name": "LMDeploy",
+      "url": "https://github.com/InternLM/lmdeploy",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/InternLM/lmdeploy",
+        "stars": 8162,
+        "forks": 792,
+        "open_issues": 689,
+        "pushed_at": "2026-11-30T08:09:22Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.18.0",
+        "latest_release_at": "2026-09-28T07:04:58Z",
+        "contributors": 166
+      }
+    },
+    "lmsys-chatbot-arena": {
+      "name": "LMSYS Chatbot Arena",
+      "url": "https://github.com/lm-sys/FastChat",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/lm-sys/FastChat",
+        "stars": 39550,
+        "forks": 4764,
+        "open_issues": 1039,
+        "pushed_at": "2026-05-01T00:25:53Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.2.36",
+        "latest_release_at": "2024-02-11T15:40:27Z",
+        "contributors": 246
+      }
+    },
+    "lobehub": {
+      "name": "LobeHub",
+      "url": "https://github.com/lobehub/lobehub",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/lobehub/lobehub",
+        "stars": 86290,
+        "forks": 16377,
+        "open_issues": 1354,
+        "pushed_at": "2026-11-30T17:17:01Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v2.3.6",
+        "latest_release_at": "2026-11-24T12:54:17Z",
+        "contributors": 367
+      }
+    },
+    "localai": {
+      "name": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/mudler/LocalAI",
+        "stars": 50628,
+        "forks": 4666,
+        "open_issues": 236,
+        "pushed_at": "2026-11-30T17:29:39Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v5.1.1",
+        "latest_release_at": "2026-11-30T13:49:43Z",
+        "contributors": 298
+      }
+    },
+    "localgpt": {
+      "name": "localGPT",
+      "url": "https://github.com/PromtEngineer/localGPT",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/PromtEngineer/localGPT",
+        "stars": 22185,
+        "forks": 2443,
+        "open_issues": 22,
+        "pushed_at": "2026-08-26T04:52:30Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 51
+      }
+    },
+    "marqo": {
+      "name": "Marqo",
+      "url": "https://github.com/marqo-ai/marqo",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/marqo-ai/marqo",
+        "stars": 5025,
+        "forks": 238,
+        "open_issues": 196,
+        "pushed_at": "2026-09-03T04:15:26Z",
+        "archived": true,
+        "license": "Apache-2.0",
+        "latest_release": "2.26.0",
+        "latest_release_at": "2026-04-07T02:19:02Z",
+        "contributors": 40
+      }
+    },
+    "mastra": {
+      "name": "Mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/mastra-ai/mastra",
+        "stars": 29921,
+        "forks": 3166,
+        "open_issues": 881,
+        "pushed_at": "2026-11-30T17:29:59Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "@mastra/core@1.86.0",
+        "latest_release_at": "2026-11-25T10:00:05Z",
+        "contributors": 702
+      }
+    },
+    "maxkb": {
+      "name": "MaxKB",
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/1Panel-dev/MaxKB",
+        "stars": 23237,
+        "forks": 3235,
+        "open_issues": 27,
+        "pushed_at": "2026-11-30T10:54:48Z",
+        "archived": false,
+        "license": "GPL-3.0",
+        "latest_release": "v2.10.10-lts",
+        "latest_release_at": "2026-11-23T02:17:37Z",
+        "contributors": 102
+      }
+    },
+    "mcp-servers": {
+      "name": "MCP servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/modelcontextprotocol/servers",
+        "stars": 92377,
+        "forks": 11996,
+        "open_issues": 9,
+        "pushed_at": "2026-11-30T11:38:29Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v2.6.0",
+        "latest_release_at": "2026-11-27T09:51:35Z",
+        "contributors": 1073
+      }
+    },
+    "mem0": {
+      "name": "Mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/mem0ai/mem0",
+        "stars": 69721,
+        "forks": 8308,
+        "open_issues": 1043,
+        "pushed_at": "2026-11-27T15:43:44Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "ts-v3.3.1",
+        "latest_release_at": "2026-09-25T17:36:35Z",
+        "contributors": 412
+      }
+    },
+    "metagpt": {
+      "name": "MetaGPT",
+      "url": "https://github.com/FoundationAgents/MetaGPT",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/FoundationAgents/MetaGPT",
+        "stars": 71531,
+        "forks": 9134,
+        "open_issues": 169,
+        "pushed_at": "2026-01-21T10:12:33Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.8.1",
+        "latest_release_at": "2024-04-22T10:56:23Z",
+        "contributors": 148
+      }
+    },
+    "milvus": {
+      "name": "Milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/milvus-io/milvus",
+        "stars": 46766,
+        "forks": 4350,
+        "open_issues": 1558,
+        "pushed_at": "2026-11-30T15:46:32Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v3.0.7",
+        "latest_release_at": "2026-11-30T03:56:50Z",
+        "contributors": 417
+      }
+    },
+    "mistral": {
+      "name": "Mistral",
+      "url": "https://github.com/mistralai/mistral-inference",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/mistralai/mistral-inference",
+        "stars": 10818,
+        "forks": 1063,
+        "open_issues": 1,
+        "pushed_at": "2026-06-16T15:40:44Z",
+        "archived": true,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": null
+      }
+    },
+    "mlc-llm": {
+      "name": "MLC LLM",
+      "url": "https://github.com/mlc-ai/mlc-llm",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/mlc-ai/mlc-llm",
+        "stars": 23443,
+        "forks": 2184,
+        "open_issues": 369,
+        "pushed_at": "2026-11-21T11:46:42Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 165
+      }
+    },
+    "mlflow": {
+      "name": "MLflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/mlflow/mlflow",
+        "stars": 29034,
+        "forks": 6683,
+        "open_issues": 2302,
+        "pushed_at": "2026-11-30T16:23:05Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v3.18.0",
+        "latest_release_at": "2026-11-04T06:51:02Z",
+        "contributors": 1299
+      }
+    },
+    "mlops-community": {
+      "name": "MLOps Community",
+      "url": "https://mlops.community/",
+      "category": "communities"
+    },
+    "mlx": {
+      "name": "MLX",
+      "url": "https://github.com/ml-explore/mlx",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/ml-explore/mlx",
+        "stars": 29344,
+        "forks": 2495,
+        "open_issues": 95,
+        "pushed_at": "2026-11-30T17:20:16Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.32.5",
+        "latest_release_at": "2026-11-25T07:24:28Z",
+        "contributors": 434
+      }
+    },
+    "mlx-lm": {
+      "name": "mlx-lm",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/ml-explore/mlx-lm",
+        "stars": 7802,
+        "forks": 1247,
+        "open_issues": 342,
+        "pushed_at": "2026-11-30T14:26:01Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.32.2",
+        "latest_release_at": "2026-10-16T02:49:02Z",
+        "contributors": 267
+      }
+    },
+    "mteb": {
+      "name": "MTEB",
+      "url": "https://github.com/embeddings-benchmark/mteb",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/embeddings-benchmark/mteb",
+        "stars": 3524,
+        "forks": 802,
+        "open_issues": 365,
+        "pushed_at": "2026-11-30T17:19:24Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "2.27.27",
+        "latest_release_at": "2026-11-28T13:31:10Z",
+        "contributors": 399
+      }
+    },
+    "nanogpt": {
+      "name": "nanoGPT",
+      "url": "https://github.com/karpathy/nanoGPT",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/karpathy/nanoGPT",
+        "stars": 65222,
+        "forks": 11222,
+        "open_issues": 369,
+        "pushed_at": "2025-11-12T19:52:34Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 37
+      }
+    },
+    "nemo-guardrails": {
+      "name": "NeMo Guardrails",
+      "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/NVIDIA-NeMo/Guardrails",
+        "stars": 7614,
+        "forks": 921,
+        "open_issues": 303,
+        "pushed_at": "2026-11-27T18:53:27Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v0.25.0",
+        "latest_release_at": "2026-11-19T09:28:07Z",
+        "contributors": 130
+      }
+    },
+    "nomic-embed": {
+      "name": "Nomic Embed",
+      "url": "https://github.com/nomic-ai/nomic",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/nomic-ai/nomic",
+        "stars": 1881,
+        "forks": 195,
+        "open_issues": 50,
+        "pushed_at": "2025-11-11T05:18:31Z",
+        "archived": false,
+        "license": null,
+        "latest_release": "v3.9.0",
+        "latest_release_at": "2025-11-11T05:18:39Z",
+        "contributors": 22
+      }
+    },
+    "nvidia-container-toolkit": {
+      "name": "NVIDIA Container Toolkit",
+      "url": "https://github.com/NVIDIA/nvidia-container-toolkit",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/NVIDIA/nvidia-container-toolkit",
+        "stars": 4658,
+        "forks": 626,
+        "open_issues": 88,
+        "pushed_at": "2026-11-30T16:05:16Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.20.2",
+        "latest_release_at": "2026-11-17T06:32:16Z",
+        "contributors": 69
+      }
+    },
+    "nvidia-device-plugin-for-kubernetes": {
+      "name": "NVIDIA device plugin for Kubernetes",
+      "url": "https://github.com/NVIDIA/k8s-device-plugin",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/NVIDIA/k8s-device-plugin",
+        "stars": 3932,
+        "forks": 890,
+        "open_issues": 90,
+        "pushed_at": "2026-11-29T23:34:50Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.20.2",
+        "latest_release_at": "2026-11-17T14:59:53Z",
+        "contributors": 92
+      }
+    },
+    "nvitop": {
+      "name": "nvitop",
+      "url": "https://github.com/XuehaiPan/nvitop",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/XuehaiPan/nvitop",
+        "stars": 7271,
+        "forks": 257,
+        "open_issues": 25,
+        "pushed_at": "2026-11-12T05:48:22Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.7.2",
+        "latest_release_at": "2026-10-26T04:38:22Z",
+        "contributors": 7
+      }
+    },
+    "nvtop": {
+      "name": "nvtop",
+      "url": "https://github.com/Syllo/nvtop",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/Syllo/nvtop",
+        "stars": 11183,
+        "forks": 468,
+        "open_issues": 92,
+        "pushed_at": "2026-11-30T15:16:58Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "3.4.0",
+        "latest_release_at": "2026-11-08T16:20:15Z",
+        "contributors": 116
+      }
+    },
+    "ollama": {
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/ollama/ollama",
+        "stars": 188624,
+        "forks": 19302,
+        "open_issues": 4867,
+        "pushed_at": "2026-11-29T18:03:39Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.40.19",
+        "latest_release_at": "2026-11-26T17:52:02Z",
+        "contributors": 631
+      }
+    },
+    "ollama-discord": {
+      "name": "Ollama Discord",
+      "url": "https://discord.com/invite/ollama",
+      "category": "communities"
+    },
+    "open-interpreter": {
+      "name": "Open Interpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/openinterpreter/openinterpreter",
+        "stars": 69010,
+        "forks": 5959,
+        "open_issues": 32,
+        "pushed_at": "2026-11-28T23:09:29Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "rust-v0.0.65",
+        "latest_release_at": "2026-11-28T07:39:09Z",
+        "contributors": 617
+      }
+    },
+    "open-webui": {
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/open-webui/open-webui",
+        "stars": 159883,
+        "forks": 23198,
+        "open_issues": 327,
+        "pushed_at": "2026-11-30T17:27:44Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v0.13.5",
+        "latest_release_at": "2026-11-25T09:37:55Z",
+        "contributors": 893
+      }
+    },
+    "openhands": {
+      "name": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/OpenHands/OpenHands",
+        "stars": 94620,
+        "forks": 12708,
+        "open_issues": 1240,
+        "pushed_at": "2026-11-30T17:17:06Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.47.0",
+        "latest_release_at": "2026-11-29T21:48:06Z",
+        "contributors": 609
+      }
+    },
+    "openllm": {
+      "name": "OpenLLM",
+      "url": "https://github.com/bentoml/OpenLLM",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/bentoml/OpenLLM",
+        "stars": 12617,
+        "forks": 852,
+        "open_issues": 26,
+        "pushed_at": "2026-11-23T17:04:03Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.6.30",
+        "latest_release_at": "2025-04-21T04:10:55Z",
+        "contributors": 34
+      }
+    },
+    "openllmetry": {
+      "name": "OpenLLMetry",
+      "url": "https://github.com/traceloop/openllmetry",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/traceloop/openllmetry",
+        "stars": 7561,
+        "forks": 1206,
+        "open_issues": 886,
+        "pushed_at": "2026-11-30T14:57:32Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "0.63.1",
+        "latest_release_at": "2026-11-16T19:09:47Z",
+        "contributors": 118
+      }
+    },
+    "opensearch": {
+      "name": "OpenSearch",
+      "url": "https://github.com/opensearch-project/OpenSearch",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/opensearch-project/OpenSearch",
+        "stars": 14095,
+        "forks": 3028,
+        "open_issues": 3397,
+        "pushed_at": "2026-11-30T17:27:25Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "3.10.1",
+        "latest_release_at": "2026-11-24T22:48:46Z",
+        "contributors": 2244
+      }
+    },
+    "openvino": {
+      "name": "OpenVINO",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/openvinotoolkit/openvino",
+        "stars": 13262,
+        "forks": 3955,
+        "open_issues": 1271,
+        "pushed_at": "2026-11-30T16:50:22Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "2026.5.0",
+        "latest_release_at": "2026-11-30T15:09:28Z",
+        "contributors": 964
+      }
+    },
+    "opik": {
+      "name": "Opik",
+      "url": "https://github.com/comet-ml/opik",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/comet-ml/opik",
+        "stars": 23530,
+        "forks": 1990,
+        "open_issues": 243,
+        "pushed_at": "2026-11-30T17:31:16Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "2.3.9",
+        "latest_release_at": "2026-11-30T13:02:36Z",
+        "contributors": 210
+      }
+    },
+    "pgvector": {
+      "name": "pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/pgvector/pgvector",
+        "stars": 23876,
+        "forks": 1421,
+        "open_issues": 22,
+        "pushed_at": "2026-11-29T22:09:56Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 28
+      }
+    },
+    "phi": {
+      "name": "Phi",
+      "url": "https://huggingface.co/microsoft/phi-4",
+      "category": "open-weight-models"
+    },
+    "phoenix": {
+      "name": "Phoenix",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/Arize-ai/phoenix",
+        "stars": 12490,
+        "forks": 1347,
+        "open_issues": 1313,
+        "pushed_at": "2026-11-30T16:16:22Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "arize-phoenix-v22.1.0",
+        "latest_release_at": "2026-11-26T07:57:33Z",
+        "contributors": 288
+      }
+    },
+    "portkey-gateway": {
+      "name": "Portkey Gateway",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/Portkey-AI/gateway",
+        "stars": 13466,
+        "forks": 1412,
+        "open_issues": 362,
+        "pushed_at": "2026-11-20T03:19:48Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.15.2",
+        "latest_release_at": "2026-01-12T08:46:07Z",
+        "contributors": 123
+      }
+    },
+    "presidio": {
+      "name": "Presidio",
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/data-privacy-stack/presidio",
+        "stars": 12123,
+        "forks": 1484,
+        "open_issues": 348,
+        "pushed_at": "2026-11-28T15:37:12Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "2.2.366",
+        "latest_release_at": "2026-10-27T09:26:55Z",
+        "contributors": 233
+      }
+    },
+    "privategpt": {
+      "name": "PrivateGPT",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/zylon-ai/private-gpt",
+        "stars": 57672,
+        "forks": 7630,
+        "open_issues": 35,
+        "pushed_at": "2026-11-30T09:02:50Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.0.1",
+        "latest_release_at": "2026-06-18T13:56:00Z",
+        "contributors": 123
+      }
+    },
+    "promptfoo": {
+      "name": "promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/promptfoo/promptfoo",
+        "stars": 27854,
+        "forks": 2890,
+        "open_issues": 1131,
+        "pushed_at": "2026-11-30T17:30:22Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "code-scan-action-0.2.3",
+        "latest_release_at": "2026-11-18T19:00:08Z",
+        "contributors": 406
+      }
+    },
+    "purplellama": {
+      "name": "PurpleLlama",
+      "url": "https://github.com/meta-llama/PurpleLlama",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/meta-llama/PurpleLlama",
+        "stars": 4499,
+        "forks": 801,
+        "open_issues": 99,
+        "pushed_at": "2026-11-20T22:10:26Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 75
+      }
+    },
+    "pydantic-ai": {
+      "name": "Pydantic AI",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/pydantic/pydantic-ai",
+        "stars": 21471,
+        "forks": 3331,
+        "open_issues": 2272,
+        "pushed_at": "2026-11-30T17:29:49Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v2.77.0",
+        "latest_release_at": "2026-11-27T23:32:31Z",
+        "contributors": 667
+      }
+    },
+    "qdrant": {
+      "name": "Qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/qdrant/qdrant",
+        "stars": 35792,
+        "forks": 2861,
+        "open_issues": 881,
+        "pushed_at": "2026-11-30T17:05:51Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.20.2",
+        "latest_release_at": "2026-11-16T13:00:46Z",
+        "contributors": 223
+      }
+    },
+    "quantization-levels-for-edge-llm-deployment": {
+      "name": "Quantization Levels for Edge LLM Deployment",
+      "url": "https://www.actian.com/blog/developer/which-quantization-level-should-you-use-for-edge-llm-deployment/",
+      "category": "learning"
+    },
+    "quivr": {
+      "name": "Quivr",
+      "url": "https://github.com/The-Vibe-Company/quivr",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/The-Vibe-Company/quivr",
+        "stars": 39666,
+        "forks": 3729,
+        "open_issues": 21,
+        "pushed_at": "2026-11-30T17:31:47Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v2.10.4",
+        "latest_release_at": "2026-11-30T13:57:26Z",
+        "contributors": 120
+      }
+    },
+    "qwen3": {
+      "name": "Qwen3",
+      "url": "https://github.com/QwenLM/Qwen3",
+      "category": "open-weight-models",
+      "github": {
+        "canonical_url": "https://github.com/QwenLM/Qwen3",
+        "stars": 27782,
+        "forks": 2113,
+        "open_issues": 75,
+        "pushed_at": "2026-01-09T03:05:47Z",
+        "archived": false,
+        "license": null,
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 50
+      }
+    },
+    "r-localllama": {
+      "name": "r/LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/",
+      "category": "communities"
+    },
+    "r-selfhosted": {
+      "name": "r/selfhosted",
+      "url": "https://www.reddit.com/r/selfhosted/",
+      "category": "communities"
+    },
+    "rag-techniques": {
+      "name": "RAG Techniques",
+      "url": "https://github.com/NirDiamant/RAG_Techniques",
+      "category": "learning",
+      "github": {
+        "canonical_url": "https://github.com/NirDiamant/RAG_Techniques",
+        "stars": 30583,
+        "forks": 3733,
+        "open_issues": 8,
+        "pushed_at": "2026-11-02T00:36:15Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "ai-agents-book-v1.0",
+        "latest_release_at": "2026-10-26T15:36:12Z",
+        "contributors": 47
+      }
+    },
+    "ragas": {
+      "name": "Ragas",
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/vibrantlabsai/ragas",
+        "stars": 16483,
+        "forks": 1876,
+        "open_issues": 619,
+        "pushed_at": "2026-11-14T03:06:20Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.4.4",
+        "latest_release_at": "2026-11-14T03:06:20Z",
+        "contributors": 251
+      }
+    },
+    "ragflow": {
+      "name": "RAGFlow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/infiniflow/ragflow",
+        "stars": 94955,
+        "forks": 11447,
+        "open_issues": 1358,
+        "pushed_at": "2026-11-30T13:11:00Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.0.0",
+        "latest_release_at": "2026-11-06T12:31:31Z",
+        "contributors": 975
+      }
+    },
+    "ray-serve": {
+      "name": "Ray Serve",
+      "url": "https://github.com/ray-project/ray",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/ray-project/ray",
+        "stars": 44414,
+        "forks": 8325,
+        "open_issues": 3921,
+        "pushed_at": "2026-11-30T16:45:11Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "ray-2.60.1",
+        "latest_release_at": "2026-11-23T18:48:03Z",
+        "contributors": 1811
+      }
+    },
+    "redis": {
+      "name": "Redis",
+      "url": "https://github.com/redis/redis",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/redis/redis",
+        "stars": 77817,
+        "forks": 24979,
+        "open_issues": 3164,
+        "pushed_at": "2026-11-30T15:00:54Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "8.12.0",
+        "latest_release_at": "2026-11-22T12:50:51Z",
+        "contributors": 977
+      }
+    },
+    "redpajama-data": {
+      "name": "RedPajama-Data",
+      "url": "https://github.com/togethercomputer/RedPajama-Data",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/togethercomputer/RedPajama-Data",
+        "stars": 4999,
+        "forks": 371,
+        "open_issues": 43,
+        "pushed_at": "2026-06-03T16:00:12Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 9
+      }
+    },
+    "rocm": {
+      "name": "ROCm",
+      "url": "https://github.com/ROCm/TheRock",
+      "category": "compute-gpus",
+      "github": {
+        "canonical_url": "https://github.com/ROCm/TheRock",
+        "stars": 1473,
+        "forks": 381,
+        "open_issues": 1442,
+        "pushed_at": "2026-11-30T17:08:45Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "therock-10.2",
+        "latest_release_at": "2026-11-18T10:12:48Z",
+        "contributors": 284
+      }
+    },
+    "seldon-core": {
+      "name": "Seldon Core",
+      "url": "https://github.com/SeldonIO/seldon-core",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/SeldonIO/seldon-core",
+        "stars": 4783,
+        "forks": 859,
+        "open_issues": 395,
+        "pushed_at": "2026-03-23T11:39:54Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v2.10.2",
+        "latest_release_at": "2025-12-19T10:55:25Z",
+        "contributors": 44
+      }
+    },
+    "semantic-kernel": {
+      "name": "Semantic Kernel",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/microsoft/semantic-kernel",
+        "stars": 28817,
+        "forks": 4896,
+        "open_issues": 419,
+        "pushed_at": "2026-11-30T16:19:13Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "dotnet-1.82.0",
+        "latest_release_at": "2026-11-07T01:00:07Z",
+        "contributors": 472
+      }
+    },
+    "sentence-transformers": {
+      "name": "Sentence Transformers",
+      "url": "https://github.com/huggingface/sentence-transformers",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/sentence-transformers",
+        "stars": 19318,
+        "forks": 3051,
+        "open_issues": 1325,
+        "pushed_at": "2026-11-30T14:52:28Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v6.3.0",
+        "latest_release_at": "2026-11-11T14:45:45Z",
+        "contributors": 393
+      }
+    },
+    "sglang": {
+      "name": "SGLang",
+      "url": "https://github.com/sgl-project/sglang",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/sgl-project/sglang",
+        "stars": 39220,
+        "forks": 10992,
+        "open_issues": 7588,
+        "pushed_at": "2026-11-30T17:14:22Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.5.23",
+        "latest_release_at": "2026-11-02T22:14:10Z",
+        "contributors": 2384
+      }
+    },
+    "should-you-use-rag-or-fine-tune": {
+      "name": "Should You Use RAG or Fine-Tune",
+      "url": "https://www.actian.com/blog/databases/should-you-use-rag-or-fine-tune-your-llm/",
+      "category": "learning"
+    },
+    "sillytavern": {
+      "name": "SillyTavern",
+      "url": "https://github.com/SillyTavern/SillyTavern",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/SillyTavern/SillyTavern",
+        "stars": 36250,
+        "forks": 6785,
+        "open_issues": 566,
+        "pushed_at": "2026-11-22T10:00:24Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "1.19.1",
+        "latest_release_at": "2026-11-19T22:25:06Z",
+        "contributors": 418
+      }
+    },
+    "skypilot": {
+      "name": "SkyPilot",
+      "url": "https://github.com/skypilot-org/skypilot",
+      "category": "deployment-infra",
+      "github": {
+        "canonical_url": "https://github.com/skypilot-org/skypilot",
+        "stars": 10906,
+        "forks": 1381,
+        "open_issues": 582,
+        "pushed_at": "2026-11-30T16:16:03Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.14.3",
+        "latest_release_at": "2026-11-16T21:39:17Z",
+        "contributors": 296
+      }
+    },
+    "smolagents": {
+      "name": "smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/smolagents",
+        "stars": 30598,
+        "forks": 3267,
+        "open_issues": 619,
+        "pushed_at": "2026-11-30T10:29:12Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.26.0",
+        "latest_release_at": "2026-05-29T05:09:47Z",
+        "contributors": 222
+      }
+    },
+    "sonar": {
+      "name": "Sonar",
+      "url": "https://github.com/dphnAI/sonar",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/dphnAI/sonar",
+        "stars": 1917,
+        "forks": 211,
+        "open_issues": 52,
+        "pushed_at": "2026-11-22T11:33:50Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "v0.26.0",
+        "latest_release_at": "2026-11-17T13:01:58Z",
+        "contributors": 43
+      }
+    },
+    "speaches": {
+      "name": "Speaches",
+      "url": "https://github.com/speaches-ai/speaches",
+      "category": "privacy-offline",
+      "github": {
+        "canonical_url": "https://github.com/speaches-ai/speaches",
+        "stars": 3793,
+        "forks": 473,
+        "open_issues": 190,
+        "pushed_at": "2026-11-30T08:31:10Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.9.0-rc.3",
+        "latest_release_at": "2025-12-27T18:55:06Z",
+        "contributors": 34
+      }
+    },
+    "superagi": {
+      "name": "SuperAGI",
+      "url": "https://github.com/TransformerOptimus/SuperAGI",
+      "category": "agents-memory",
+      "github": {
+        "canonical_url": "https://github.com/TransformerOptimus/SuperAGI",
+        "stars": 17755,
+        "forks": 2225,
+        "open_issues": 271,
+        "pushed_at": "2025-01-22T22:14:07Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v0.0.14",
+        "latest_release_at": "2024-01-16T14:21:23Z",
+        "contributors": 75
+      }
+    },
+    "tabby": {
+      "name": "Tabby",
+      "url": "https://github.com/TabbyML/tabby",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/TabbyML/tabby",
+        "stars": 33945,
+        "forks": 1801,
+        "open_issues": 350,
+        "pushed_at": "2026-06-30T20:38:02Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v0.32.0",
+        "latest_release_at": "2026-01-25T17:07:44Z",
+        "contributors": 118
+      }
+    },
+    "tensorrt-llm": {
+      "name": "TensorRT-LLM",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/NVIDIA/TensorRT-LLM",
+        "stars": 15161,
+        "forks": 2979,
+        "open_issues": 2066,
+        "pushed_at": "2026-11-30T17:03:42Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v1.3.0",
+        "latest_release_at": "2026-11-20T02:45:00Z",
+        "contributors": 536
+      }
+    },
+    "text-embeddings-inference": {
+      "name": "Text Embeddings Inference",
+      "url": "https://github.com/huggingface/text-embeddings-inference",
+      "category": "embeddings",
+      "github": {
+        "canonical_url": "https://github.com/huggingface/text-embeddings-inference",
+        "stars": 5143,
+        "forks": 476,
+        "open_issues": 207,
+        "pushed_at": "2026-11-25T14:37:28Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.10.0",
+        "latest_release_at": "2026-11-25T14:44:42Z",
+        "contributors": 96
+      }
+    },
+    "text-generation-web-ui": {
+      "name": "Text generation web UI",
+      "url": "https://github.com/oobabooga/textgen",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/oobabooga/textgen",
+        "stars": 47755,
+        "forks": 5985,
+        "open_issues": 872,
+        "pushed_at": "2026-08-17T17:38:16Z",
+        "archived": false,
+        "license": "AGPL-3.0",
+        "latest_release": "v4.9",
+        "latest_release_at": "2026-05-20T19:02:34Z",
+        "contributors": 393
+      }
+    },
+    "the-illustrated-transformer": {
+      "name": "The Illustrated Transformer",
+      "url": "https://jalammar.github.io/illustrated-transformer/",
+      "category": "learning"
+    },
+    "triton-inference-server": {
+      "name": "Triton Inference Server",
+      "url": "https://github.com/triton-inference-server/server",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/triton-inference-server/server",
+        "stars": 11170,
+        "forks": 1880,
+        "open_issues": 905,
+        "pushed_at": "2026-11-30T05:28:26Z",
+        "archived": false,
+        "license": "BSD-3-Clause",
+        "latest_release": "v2.75.0",
+        "latest_release_at": "2026-11-17T21:06:27Z",
+        "contributors": 155
+      }
+    },
+    "trulens": {
+      "name": "TruLens",
+      "url": "https://github.com/truera/trulens",
+      "category": "eval-observability",
+      "github": {
+        "canonical_url": "https://github.com/truera/trulens",
+        "stars": 3708,
+        "forks": 418,
+        "open_issues": 178,
+        "pushed_at": "2026-11-30T07:57:03Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "trulens-2.16.0",
+        "latest_release_at": "2026-10-19T17:17:18Z",
+        "contributors": 136
+      }
+    },
+    "txtai": {
+      "name": "txtai",
+      "url": "https://github.com/neuml/txtai",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/neuml/txtai",
+        "stars": 13753,
+        "forks": 1088,
+        "open_issues": 15,
+        "pushed_at": "2026-11-30T13:00:39Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v9.15.0",
+        "latest_release_at": "2026-11-23T10:29:07Z",
+        "contributors": 121
+      }
+    },
+    "typesense": {
+      "name": "Typesense",
+      "url": "https://github.com/typesense/typesense",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/typesense/typesense",
+        "stars": 27192,
+        "forks": 1039,
+        "open_issues": 950,
+        "pushed_at": "2026-11-27T12:06:31Z",
+        "archived": false,
+        "license": "GPL-3.0",
+        "latest_release": "v30.2",
+        "latest_release_at": "2026-04-19T16:00:09Z",
+        "contributors": 60
+      }
+    },
+    "unstructured": {
+      "name": "Unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured",
+      "category": "rag-orchestration",
+      "github": {
+        "canonical_url": "https://github.com/Unstructured-IO/unstructured",
+        "stars": 15807,
+        "forks": 1413,
+        "open_issues": 501,
+        "pushed_at": "2026-11-24T21:10:25Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "0.27.38",
+        "latest_release_at": "2026-11-24T21:10:09Z",
+        "contributors": 187
+      }
+    },
+    "vald": {
+      "name": "Vald",
+      "url": "https://github.com/vdaas/vald",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/vdaas/vald",
+        "stars": 1735,
+        "forks": 94,
+        "open_issues": 151,
+        "pushed_at": "2026-11-30T07:32:54Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v1.8.1",
+        "latest_release_at": "2026-11-09T01:44:48Z",
+        "contributors": 38
+      }
+    },
+    "vane": {
+      "name": "Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "uis",
+      "github": {
+        "canonical_url": "https://github.com/ItzCrazyKns/Vane",
+        "stars": 38364,
+        "forks": 4322,
+        "open_issues": 391,
+        "pushed_at": "2026-09-01T14:12:12Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.12.2",
+        "latest_release_at": "2026-04-10T13:30:52Z",
+        "contributors": 50
+      }
+    },
+    "vector-db-sizing-calculator": {
+      "name": "Vector DB sizing calculator",
+      "url": "https://github.com/actian-devs/vector-db-calculator",
+      "category": "related",
+      "github": {
+        "canonical_url": "https://github.com/actian-devs/vector-db-calculator",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-23T17:59:29Z",
+        "archived": false,
+        "license": null,
+        "latest_release": null,
+        "latest_release_at": null,
+        "contributors": 2
+      }
+    },
+    "vectordbbench": {
+      "name": "VectorDBBench",
+      "url": "https://github.com/zilliztech/VectorDBBench",
+      "category": "datasets-benchmarks",
+      "github": {
+        "canonical_url": "https://github.com/zilliztech/VectorDBBench",
+        "stars": 1206,
+        "forks": 457,
+        "open_issues": 158,
+        "pushed_at": "2026-11-30T03:12:29Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v2.0.0",
+        "latest_release_at": "2026-09-10T13:18:03Z",
+        "contributors": 120
+      }
+    },
+    "vespa": {
+      "name": "Vespa",
+      "url": "https://github.com/vespa-engine/vespa",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/vespa-engine/vespa",
+        "stars": 7202,
+        "forks": 753,
+        "open_issues": 279,
+        "pushed_at": "2026-11-30T15:44:38Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v8.796.11",
+        "latest_release_at": "2026-11-30T03:52:28Z",
+        "contributors": 221
+      }
+    },
+    "vllm": {
+      "name": "vLLM",
+      "url": "https://github.com/vllm-project/vllm",
+      "category": "inference-servers",
+      "github": {
+        "canonical_url": "https://github.com/vllm-project/vllm",
+        "stars": 97909,
+        "forks": 25500,
+        "open_issues": 11449,
+        "pushed_at": "2026-11-30T17:24:03Z",
+        "archived": false,
+        "license": "Apache-2.0",
+        "latest_release": "v0.34.0",
+        "latest_release_at": "2026-11-16T23:22:00Z",
+        "contributors": 4257
+      }
+    },
+    "weaviate": {
+      "name": "Weaviate",
+      "url": "https://github.com/weaviate/weaviate",
+      "category": "vector-databases",
+      "github": {
+        "canonical_url": "https://github.com/weaviate/weaviate",
+        "stars": 16974,
+        "forks": 1442,
+        "open_issues": 906,
+        "pushed_at": "2026-11-30T17:30:30Z",
+        "archived": false,
+        "license": "NOASSERTION",
+        "latest_release": "v1.41.0",
+        "latest_release_at": "2026-11-23T21:07:20Z",
+        "contributors": 192
+      }
+    },
+    "what-is-a-vector-database": {
+      "name": "What Is a Vector Database",
+      "url": "https://www.youtube.com/watch?v=pesWa2wod0k",
+      "category": "learning"
+    },
+    "what-is-agent-memory": {
+      "name": "What Is Agent Memory",
+      "url": "https://www.youtube.com/watch?v=lq9AVW87B-g",
+      "category": "learning"
+    },
+    "whisper-cpp": {
+      "name": "whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "category": "local-runtimes",
+      "github": {
+        "canonical_url": "https://github.com/ggml-org/whisper.cpp",
+        "stars": 55702,
+        "forks": 6376,
+        "open_issues": 371,
+        "pushed_at": "2026-11-30T14:28:28Z",
+        "archived": false,
+        "license": "MIT",
+        "latest_release": "v1.9.6",
+        "latest_release_at": "2026-11-23T17:51:11Z",
+        "contributors": 1196
+      }
+    }
+  }
+}
