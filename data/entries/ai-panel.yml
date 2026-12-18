@@ -1,0 +1,8 @@
+name: ai-panel
+url: https://github.com/ai-dashboad/ai-panel
+category: deployment-infra
+description: Self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
+language: Go
+license: MIT
+proprietary: false
+added: '2026-12-18'
