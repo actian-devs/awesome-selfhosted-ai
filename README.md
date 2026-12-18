@@ -170,6 +170,7 @@ The full stack for running AI on your own hardware: models, inference, embedding
 
 ## Deployment & infra
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [GPUStack](https://github.com/gpustack/gpustack) - GPU cluster manager for high-performance model serving.
 - [KServe](https://github.com/kserve/kserve) - Standardized model serving on Kubernetes.
 - [KubeRay](https://github.com/kuberay-project/kuberay) - Toolkit to run Ray applications on Kubernetes.
