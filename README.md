@@ -98,6 +98,7 @@ The full stack for running AI on your own hardware: models, inference, embedding
 
 ## UIs
 
+- [Alook](https://alook.ai/blog/t3-code-alternatives) - Open-source (Apache-2.0) local-first multiplayer AI team chat UI connecting local Claude Code, Codex, OpenCode, and Pi agents into shared channels ([GitHub](https://github.com/alookai/alook)).
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - All-in-one desktop and Docker AI app with built-in RAG.
 - [Big-AGI](https://github.com/enricoros/big-AGI) - Personal AI suite with personas, voice, and tools.
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-based UI and backend for diffusion models.
